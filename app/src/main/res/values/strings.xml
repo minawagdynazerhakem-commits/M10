@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">M10</string>
+    <string name="app_tagline">Beyond Control</string>
+    <string name="accessibility_service_description">Optional M10 Remote Assistance status helper. Only active when explicitly enabled by you to share foreground session state with authorized paired devices. Cannot read passwords or perform hidden actions.</string>
+    <string name="notif_channel_session_name">M10 Device Sessions</string>
+    <string name="notif_channel_session_desc">Real-time connection status, active file transfers, and security alerts.</string>
+    <string name="notif_channel_projection_name">M10 Screen Sharing</string>
+    <string name="notif_channel_projection_desc">Active Android screen sharing consent session indicator.</string>
+    <string name="nav_home">Core</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_ai">M10 AI</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_security">Security</string>
+</resources>

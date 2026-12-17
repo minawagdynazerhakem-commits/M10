@@ -1,0 +1,6 @@
+{
+  "name": "M10",
+  "description": "M10 — Beyond Control: Multi-device intelligent control ecosystem with secure QR pairing, TLS WebSocket control, telemetry, file transfer, and M10 AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
